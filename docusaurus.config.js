@@ -40,6 +40,7 @@ const config = {
     locales: ['en'],
   },
   plugins: [
+    ['./plugins/gtag-consent', {trackingID: 'G-BXX397L1KH'}],
     [
         '@docusaurus/plugin-content-blog',
         {
@@ -90,7 +91,6 @@ const config = {
       'classic',
       /** @type {import('@docusaurus/preset-classic').Options} */
       ({
-        gtag: {trackingID: 'G-BXX397L1KH'},
         docs: false,
         blog: {
           showReadingTime: true,
@@ -114,7 +114,6 @@ const config = {
   ],
   scripts: [
     {src:'/js/captcha.js',module:true},
-    '/js/visitorqueue.js',
     '/js/odsl_client.js',
     {src:'https://www.google.com/recaptcha/api.js?onload=recaptchaOnload&render=explicit', defer: true, async: true},
     {src:'https://opendatadsl.statuspage.io/embed/script.js', defer: true, async: true},
