@@ -27,3 +27,4 @@ yarn-error.log*
 config.json
 .idea/
 *.lock
+_to_delete/

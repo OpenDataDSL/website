@@ -3,9 +3,9 @@ Cloud Terms Of Service
 
 Terms of service for using our Cloud Services
 
-_Last updated 9th July 2021_
+_Last updated 30th November 2026_
 
-Walkfares Ltd., OpenDataDSL and ODSL (“**we**”, “**us**” or “**our**”) are pleased to offer certain web services (“**Cloud Services**”) according to the terms and conditions in this agreement (“**Agreement**”). By creating an account to use the Cloud Services, you agree to this Agreement. If you represent an organization, you represent and warrant that you are authorized to agree to this Agreement on behalf or your organization. If you do not agree to this Agreement, do not use the Cloud Services.
+OpenDataDSL Ltd (registered in the UK, company number 11489767), trading as OpenDataDSL and ODSL (“**we**”, “**us**” or “**our**”) are pleased to offer certain web services (“**Cloud Services**”) according to the terms and conditions in this agreement (“**Agreement**”). By creating an account to use the Cloud Services, you agree to this Agreement. If you represent an organization, you represent and warrant that you are authorized to agree to this Agreement on behalf or your organization. If you do not agree to this Agreement, do not use the Cloud Services.
 
 ## 1\. Cloud Services
 
@@ -27,9 +27,9 @@ If you purchase consulting or professional services for the Cloud Services (“*
 
 ## 4\. Your Data
 
-**(a)** You will ensure that your data, and your use of it, complies with this Agreement and any applicable law. If you include payment cardholder information in your use of the Cloud Services, Walkfares Ltd will maintain all applicable Payment Card Industry Data Security Standard requirements. We may deactivate your account if you do not use it for 30 days, after which we will use commercially reasonable efforts to allow you to reactivate the cluster by request to us.
+**(a)** You will ensure that your data, and your use of it, complies with this Agreement and any applicable law. If you include payment cardholder information in your use of the Cloud Services, OpenDataDSL Ltd will maintain all applicable Payment Card Industry Data Security Standard requirements. We may deactivate your account if you do not use it for 30 days, after which we will use commercially reasonable efforts to allow you to reactivate the cluster by request to us.
 
-**(b) Data Processing**. The parties will comply with the Walkfares Ltd Data Processing Agreement (“DPA”) available at [Cloud Data Processing Agreement](Cloud-Data-Processing-Agreement) , which is incorporated into this Agreement.
+**(b) Data Processing**. The parties will comply with the OpenDataDSL Ltd Data Processing Agreement (“DPA”) available at [Cloud Data Processing Agreement](Cloud-Data-Processing-Agreement) , which is incorporated into this Agreement.
 
 **(c) Security**. Each party has obligations with respect to the security of the Cloud Services. We will implement and maintain appropriate technical and organizational security measures. The current technical and organizational security measures are described at [Technical and Organizational Security Measures](Technical-and-Organizational-Security-Measures) . You are responsible for properly configuring and using the Cloud Services and taking your own steps to maintain appropriate security, protection and backup of your data. You will not disclose your User credentials to any unauthorized persons. You are responsible for all activities in your account, regardless of whether undertaken by you, your employees or a third party (including contractors or agents). We and our affiliates are not responsible for unauthorized access to your account unless caused by our breach of this Agreement. You will contact us immediately if you believe unauthorized activity has occurred in your account or if your account information is lost or stolen.
 

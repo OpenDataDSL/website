@@ -3,13 +3,13 @@ Cloud Data Processing Agreement
 
 Data protection requirements with respect to the processing of Customer Personal Data
 
-_Last updated 9th July 2021_
+_Last updated 30th November 2026_
 
 This Data Processing Agreement (**“DPA”**) is incorporated into and forms a part of the Cloud Subscription Agreement, Cloud Terms of Service, or other applicable service or subscription agreement between you and OpenDataDSL with respect to your use of the Cloud Services (**“OpenDataDSL Agreement”**). This DPA sets out data protection requirements with respect to the processing of Customer Personal Data (as defined below) that is collected, stored, or otherwise processed by OpenDataDSL for the purpose of providing the Cloud Services. This DPA is effective on the effective date of the OpenDataDSL Agreement, unless this DPA is separately executed in which case it is effective on the date of the last signature.
 
 ## 1\. Definitions
 
-The following terms have the following meanings when used in this DPA. Any capitalized terms that are not defined in this DPA have the meaning provided in your MongoDB Agreement.
+The following terms have the following meanings when used in this DPA. Any capitalized terms that are not defined in this DPA have the meaning provided in your OpenDataDSL Agreement.
 
 “**Data Protection Act of 2018**” The Data Protection Act 2018 is the UK’s implementation of the General Data Protection Regulation (GDPR).
 
