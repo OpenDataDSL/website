@@ -146,6 +146,14 @@ const BenefitList = [
 const Articles = [
   {
     type: "Blog",
+    date: "Nov 27, 2026",
+    title: "Blog: Publications",
+    link: "./blog/publications",
+    image: "/img/blog/publications-hero-square.png",
+    text: "Your market report, written on live data and sent as a PDF: commentary, composition charts and tables on pages, with an edition for every date."
+  },
+  {
+    type: "Blog",
     date: "Nov 07, 2026",
     title: "Blog: Data Loaders",
     link: "./blog/data-loaders",
@@ -297,6 +305,45 @@ export function AIHero() {
     </section>
   );
 };
+
+// The spotlight under the hero: one product, a high impact message, and a picture of it at work
+export function Spotlight() {
+  return (
+    <section className="home-spotlight" id="spotlight">
+      <div className="container home-spotlight__inner">
+        <div className="home-spotlight__text">
+          <p className="eyebrow"><i className="bi bi-stars" /> In the spotlight: Publications</p>
+          <h2>Your market report. Written on live data. In every inbox before the market opens.</h2>
+          <p className="home-spotlight__lead">
+            Stop pasting charts into documents. Lay out your commentary with the charts and tables from your
+            compositions and reports, click Mark ready, and the data is frozen, the PDF is made and your
+            distribution list has it.
+          </p>
+          <ul className="home-spotlight__points">
+            <li><i className="bi bi-graph-up-arrow" /><span><b>Charts and tables straight from your data</b>, for the date of the report, never copied by hand</span></li>
+            <li><i className="bi bi-stars" /><span><b>Fusion AI writes the commentary</b> from the numbers on the page, ready for you to check and send</span></li>
+            <li><i className="bi bi-send-check" /><span><b>Frozen, made into a PDF and emailed</b> the moment you mark it ready</span></li>
+            <li><i className="bi bi-calendar2-plus" /><span><b>An edition for every date</b>: one click makes tomorrow's from today's</span></li>
+          </ul>
+          <div className="home-spotlight__actions">
+            <a className="btn-solid" href="/features/publications">See Publications</a>
+            <a className="btn-ghost" href="/blog/publications">Read the blog <i className="bi bi-arrow-right" /></a>
+          </div>
+        </div>
+        <div className="home-spotlight__visual">
+          <div className="home-spotlight__screen">
+            <BrowserFrame src="/img/product/publications.png" alt="Publications: a weekly power outlook laid out on an A4 page with commentary, charts and a table" />
+          </div>
+          <img className="home-spotlight__pdf" src="/img/blog/publications-pdf-page.png" alt="The PDF of the report" loading="lazy" />
+          <div className="home-spotlight__sent">
+            <i className="bi bi-envelope-check-fill" />
+            <span><b>Weekly power outlook.pdf</b>sent to trading and risk</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
 
 export function BrowserFrame({src, alt}) {
   return (

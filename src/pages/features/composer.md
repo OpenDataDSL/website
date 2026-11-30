@@ -256,7 +256,7 @@ import {Demo} from '/src/components/Forms.js';
 		<h2>See Your Spreads in Composer</h2>
 		<p style={{fontSize: "1.2rem", marginBottom: "40px"}}>Book a demo and we will build a composition on your own curves, from a spread or a margin your team calculates every day.</p>
 		<a href="/SignUp" className="cta_button" style={{background: "#1f5fbf", color: "white"}}>Get Started Today</a>
-		<NextButton link="/features/odsl-code" text="ODSL Language" />
+		<NextButton link="/features/publications" text="Publications" />
 	</div>
 </section>
 

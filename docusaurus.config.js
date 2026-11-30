@@ -172,6 +172,7 @@ const config = {
             {to: '/features/validation', label: 'Validation'},
             {to: '/features/smart-curves', label: 'Smart Curves'},
             {to: '/features/composer', label: 'Composer'},
+            {to: '/features/publications', label: 'Publications'},
             {to: '/features/odsl-code', label: 'ODSL Language'},
             {to: '/features/fusion', label: 'Fusion AI'},
             {to: '/features/ai-assistants', label: 'AI Assistants'},

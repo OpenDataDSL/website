@@ -2,7 +2,7 @@ import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
-import {AIHero, HomepageFeatures, News} from '@site/src/components/HomepageFeatures';
+import {AIHero, Spotlight, HomepageFeatures, News} from '@site/src/components/HomepageFeatures';
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import React, { useEffect } from 'react'
@@ -22,6 +22,7 @@ export default function Home() {
     <Layout title={`${siteConfig.title}`} description="The Energy Intelligence Platform">
       <main>
         <AIHero />
+        <Spotlight />
         <HomepageFeatures />
         <News />
       </main>
