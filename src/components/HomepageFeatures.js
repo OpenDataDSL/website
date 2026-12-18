@@ -345,6 +345,46 @@ export function Spotlight() {
   );
 }
 
+// Second spotlight: an insight report built with Claude on the platform
+export function SpotlightEntsoe() {
+  return (
+    <section className="home-spotlight home-spotlight--reverse" id="spotlight-entsoe">
+      <div className="container home-spotlight__inner">
+        <div className="home-spotlight__text">
+          <p className="eyebrow"><i className="bi bi-lightning-charge" /> In the spotlight: Entso-e Day</p>
+          <h2>A whole day in the European power grid. One report. Built in conversation with Claude.</h2>
+          <p className="home-spotlight__lead">
+            Pick a country and a delivery day and see where the power came from, what it cost, how the
+            neighbours compared and how close the forecasts were, in plain language and live from ENTSO-E data.
+            Dr. Anja Vinzelberg built it with Claude connected to OpenDataDSL.
+          </p>
+          <ul className="home-spotlight__points">
+            <li><i className="bi bi-question-circle" /><span><b>Nine tabs, nine plain questions</b>, each answered in a sentence before the charts</span></li>
+            <li><i className="bi bi-globe-europe-africa" /><span><b>Any country, any day</b>, with neighbours, cross-border flows and a 90 day history</span></li>
+            <li><i className="bi bi-battery-charging" /><span><b>A battery calculator</b> showing what storage could have earned on real prices</span></li>
+            <li><i className="bi bi-chat-dots" /><span><b>Made by asking, not coding</b>: the same approach works on any data in your account</span></li>
+          </ul>
+          <div className="home-spotlight__actions">
+            <a className="btn-solid" href="/insights/day-in-the-grid">See the report</a>
+            <a className="btn-ghost" href="/insights/day-in-the-grid#how-it-was-made">How it was made <i className="bi bi-arrow-right" /></a>
+          </div>
+          <p className="home-spotlight__source">Data source: ENTSO-E Transparency Platform.</p>
+        </div>
+        <div className="home-spotlight__visual">
+          <div className="home-spotlight__screen">
+            <BrowserFrame src="/img/insights/day-in-the-grid/03-generation-and-price.jpg" alt="Entso-e Day report: generation by source against demand, share of each source and the day-ahead price" />
+          </div>
+          <img className="home-spotlight__pdf home-spotlight__map" src="/img/insights/day-in-the-grid/09-country-map.jpg" alt="Average day-ahead price of each country on the map" loading="lazy" />
+          <div className="home-spotlight__sent">
+            <i className="bi bi-stars" />
+            <span><b>Built with Claude</b>on the OpenDataDSL platform</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export function BrowserFrame({src, alt}) {
   return (
     <div className="browser-frame">
