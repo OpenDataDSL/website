@@ -20,6 +20,8 @@ export const shots = [
 	{ src: IMG + '07-battery.jpg', tab: 'Battery', title: 'What could a battery have earned?', text: 'Set the power, duration and efficiency. The report works out one charge and discharge cycle on day-ahead prices for six storage durations.' },
 	{ src: IMG + '08-markets.jpg', tab: 'Markets & Flows', title: 'Neighbouring markets', text: 'The selected zone against its neighbours: who paid more, for how many hours, and the largest price gap of the day.' },
 	{ src: IMG + '09-country-map.jpg', tab: 'Country picker', title: 'Europe at a glance', text: 'The average day-ahead price of every country on the map. Click one to load its day.' },
+	{ src: IMG + '13-forecast-accuracy.jpg', tab: 'Forecasts', title: 'How close were the plans to reality?', text: 'Load, residual load, solar and wind forecasts scored against what actually happened, each with its gap through the day.' },
+	{ src: IMG + '14-forecast-plan-and-reality.jpg', tab: 'Forecasts', title: 'Forecast against actual', text: 'Solar, onshore and offshore wind: the forecast as a dashed line, the actual as a solid one, with the hours above and below forecast shaded.' },
 	{ src: IMG + '10-grid-and-reserves.jpg', tab: 'Grid & Reserves', title: 'How stable was the grid?', text: 'Imbalance prices against day-ahead, the gap between them, and imbalance volumes by direction.' },
 	{ src: IMG + '11-compare.jpg', tab: 'Compare', title: 'Two countries side by side', text: 'Demand, renewable, wind and solar share for the selection and any other country on the same day.' },
 	{ src: IMG + '12-trends.jpg', tab: 'Trends', title: 'How unusual was this day?', text: 'Where the day stands against the days before it, on average, highest and lowest price, price gap and evening price.' },
@@ -36,7 +38,7 @@ export const shots = [
 		<h2>What the Report Shows</h2>
 		<p>Nine tabs, each built around one question. Click any screenshot to see it full size.</p>
 		<InsightGallery items={shots} />
-		<p className="feature-caption" style={{marginTop: "28px"}}>Screenshots show Germany and Luxembourg on 17 December 2026.</p>
+		<p className="feature-caption" style={{marginTop: "28px"}}>Screenshots show Germany and Luxembourg on 17 December 2026, and on 22 December 2026 for the Forecasts tab.</p>
 	</div>
 </section>
 
